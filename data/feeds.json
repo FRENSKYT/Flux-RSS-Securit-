@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:13:13.033Z",
+  "generatedAt": "2026-11-29T19:30:34.702Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,23 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120371",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+      "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+      "date": "2026-11-29T13:15:25.000Z",
+      "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné ! a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Azure",
+        "Cybersécurité",
+        "Microsoft",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=119678",
       "feed": "itconnect",
@@ -429,23 +446,6 @@
         "Fuite de données",
         "GitHub",
         "Phishing"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120239",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-      "link": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-      "date": "2026-11-26T05:17:49.000Z",
-      "summary": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Microsoft",
-        "Mise à jour",
-        "NTLM",
-        "Windows"
       ],
       "cves": []
     },
