@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:30:34.702Z",
+  "generatedAt": "2026-11-30T11:00:58.157Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,73 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120386",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+      "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+      "date": "2026-11-30T07:44:14.000Z",
+      "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité",
+        "IA"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120373",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+      "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+      "date": "2026-11-30T07:20:04.000Z",
+      "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Supervision"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120380",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+      "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+      "date": "2026-11-30T06:27:00.000Z",
+      "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Vulnérabilité",
+        "Wordpress"
+      ],
+      "cves": [
+        "CVE-2026-125812"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120377",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+      "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+      "date": "2026-11-30T06:02:58.000Z",
+      "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Fuite de données",
+        "Gestionnaire de mots de passe",
+        "Phishing"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=120371",
       "feed": "itconnect",
@@ -381,71 +448,6 @@
         "cloudflare",
         "DNS",
         "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120311",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-      "link": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-      "date": "2026-11-26T16:14:00.000Z",
-      "summary": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Fortinet"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120266",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
-      "link": "https://www.it-connect.fr/fifa-cyberattaque-handsome-boy-hacking-club-fuite-donnees/",
-      "date": "2026-11-26T15:22:58.000Z",
-      "summary": "La FIFA confirme un vol de données personnelles et professionnelles, revendiqué par le Handsome Boy Hacking Club : voici ce que l'on sait. Le post La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120268",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Claude : les artefacts peuvent désormais être installés comme des applications sur Windows et Mac",
-      "link": "https://www.it-connect.fr/claude-artefacts-applications-mac-windows/",
-      "date": "2026-11-26T08:29:23.000Z",
-      "summary": "Anthropic lance Install as app : les artefacts de Claude s'installent comme des applications Mac et Windows, avec un accès complet possible à l'ordinateur. Le post Claude : les artefacts peuvent désormais être installés comme des applications sur Windows et Mac a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "Claude",
-        "IA",
-        "Mac",
-        "Windows"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120261",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
-      "link": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
-      "date": "2026-11-26T05:51:00.000Z",
-      "summary": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié. Le post Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ? a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Fuite de données",
-        "GitHub",
-        "Phishing"
       ],
       "cves": []
     },
