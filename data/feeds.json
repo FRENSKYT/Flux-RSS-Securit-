@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:14:00.599Z",
+  "generatedAt": "2026-12-01T16:25:47.668Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,174 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120457",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token",
+      "link": "https://www.it-connect.fr/hetzner-inference-api-ia-europe/",
+      "date": "2026-12-01T15:18:00.000Z",
+      "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l'essentiel. Le post Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token a été publié sur IT-Connect .",
+      "categories": [
+        "IA",
+        "Cloud",
+        "Confidentialité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120436",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+      "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
+      "date": "2026-12-01T14:40:24.000Z",
+      "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Firefox",
+        "Privacy",
+        "Tor",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120426",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
+      "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
+      "date": "2026-12-01T13:40:02.000Z",
+      "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ? a été publié sur IT-Connect .",
+      "categories": [
+        "Microsoft 365",
+        "Entra ID",
+        "MFA",
+        "Microsoft",
+        "Mot de passe"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120434",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif",
+      "link": "https://www.it-connect.fr/google-authenticator-ios-27-plantage-version-5-2-3/",
+      "date": "2026-12-01T12:25:27.000Z",
+      "summary": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif a été publié sur IT-Connect .",
+      "categories": [
+        "Mobile",
+        "Bug",
+        "Google",
+        "iOS",
+        "MFA"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=119107",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "IA : le guide pour débuter avec les outils de codage agentique",
+      "link": "https://www.it-connect.fr/ia-llm-guide-debuter-avec-les-outils-de-codage-agentique/",
+      "date": "2026-12-01T08:45:00.000Z",
+      "summary": "Qu'est-ce qu'un outil de codage agentique ? Découvrez son fonctionnement, les différentes familles d'outils, leurs points communs et leurs différences. Le post IA : le guide pour débuter avec les outils de codage agentique a été publié sur IT-Connect .",
+      "categories": [
+        "IA"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120431",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace",
+      "link": "https://www.it-connect.fr/aws-quick-docs-sheets-slides-amazon/",
+      "date": "2026-12-01T08:23:00.000Z",
+      "summary": "AWS Quick (ex-Amazon Quick) lance Quick Docs, Sheets et Slides, où des agents IA éditent vos fichiers, face à Microsoft 365 et Google Workspace. Le post AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace a été publié sur IT-Connect .",
+      "categories": [
+        "Entreprise",
+        "Amazon",
+        "AWS",
+        "IA",
+        "Microsoft 365"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120418",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+      "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+      "date": "2026-12-01T05:57:43.000Z",
+      "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cloud",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=119444",
       "feed": "itconnect",
@@ -277,118 +445,6 @@
         "Cybersécurité",
         "Microsoft",
         "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=119678",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-      "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
-      "date": "2026-11-27T19:45:50.000Z",
-      "summary": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Proxmox",
-        "Ransomware",
-        "VMware"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120357",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
-      "link": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
-      "date": "2026-11-27T16:38:46.000Z",
-      "summary": "KB5138318 : Microsoft a corrigé en urgence les écrans bleus de la mort (erreur 0x139) causés par le hotpatch de novembre 2026 sur Windows Server 2025. Le post Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Mise à jour",
-        "Windows Server",
-        "Windows Server 2025"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120353",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées",
-      "link": "https://www.it-connect.fr/danfoss-mitel-juniper-xen-orchestra-10-failles-exploitees-cisa/",
-      "date": "2026-11-27T09:36:00.000Z",
-      "summary": "La CISA a ajouté 10 failles exploitées à son catalogue KEV : contrôleurs Danfoss, Mitel MiCollab, Juniper et Xen Orchestra. Voici les failles en question. Le post Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120339",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux",
-      "link": "https://www.it-connect.fr/clonezilla-live-3-3-5-3-zfs-mdraid/",
-      "date": "2026-11-27T08:55:00.000Z",
-      "summary": "Clonezilla Live 3.3.5-3 ajoute la prise en charge de ZFS, clone le RAID logiciel MDRAID de disque à disque et corrige des bugs risqués pour vos données. Le post Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Linux",
-        "Open Source",
-        "RAID",
-        "Sauvegarde"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120171",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "GLPI AI : découvrez comment l’IA peut aider vos techniciens au quotidien",
-      "link": "https://www.it-connect.fr/tuto-glpi-ai/",
-      "date": "2026-11-27T08:31:20.000Z",
-      "summary": "Tutoriel GLPI AI : installez le plugin, choisissez votre fournisseur d'IA, résumez vos tickets et branchez un client IA sur GLPI via le protocole MCP. Le post GLPI AI : découvrez comment l’IA peut aider vos techniciens au quotidien a été publié sur IT-Connect .",
-      "categories": [
-        "IA",
-        "Self-Hosting & Open Source",
-        "Claude",
-        "GLPI",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=57003",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-      "link": "https://www.it-connect.fr/bon-plan-les-licences-office-2021-et-windows-11-en-promotion/",
-      "date": "2026-11-27T08:30:31.000Z",
-      "summary": "Pour le Black Friday 2026, notre partenaire GoDeal24 propose une nouvelle salve de promotions sur les licences de produits Microsoft (Windows, Office, etc.) et d'autres logiciels. Le post Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
-      "categories": [
-        "Bons Plans"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120170",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "GLPI 12 : voici les nouveautés de cette nouvelle version majeure",
-      "link": "https://www.it-connect.fr/glpi-12-nouveautes/",
-      "date": "2026-11-27T08:00:00.000Z",
-      "summary": "GLPI 12 refond la base de connaissances, contrôle les sessions et crée des OLA par groupe. Voici nos tests et les points à vérifier avant de migrer. Le post GLPI 12 : voici les nouveautés de cette nouvelle version majeure a été publié sur IT-Connect .",
-      "categories": [
-        "Self-Hosting & Open Source",
-        "GLPI",
-        "Open Source"
       ],
       "cves": []
     },
@@ -679,61 +735,6 @@
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
       "categories": [],
       "cves": []
     },
