@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:25:47.668Z",
+  "generatedAt": "2026-12-02T14:01:33.677Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,137 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=120503",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+      "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+      "date": "2026-12-02T12:26:47.000Z",
+      "summary": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-98232"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120506",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+      "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+      "date": "2026-12-02T08:54:00.000Z",
+      "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Fuite de données"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120476",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
+      "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
+      "date": "2026-12-02T08:23:20.000Z",
+      "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Cloud",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120237",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
+      "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
+      "date": "2026-12-02T08:00:00.000Z",
+      "summary": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés a été publié sur IT-Connect .",
+      "categories": [
+        "Linux & Logiciels Libres",
+        "anssi",
+        "Deploiement",
+        "WAPT"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120358",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+      "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+      "date": "2026-12-02T06:38:39.000Z",
+      "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-99362"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120473",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
+      "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+      "date": "2026-12-01T19:56:00.000Z",
+      "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027 a été publié sur IT-Connect .",
+      "categories": [
+        "Matériel",
+        "Hardware",
+        "IA",
+        "Nvidia"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120471",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA",
+      "link": "https://www.it-connect.fr/google-historique-recherche-entrainement-ia/",
+      "date": "2026-12-01T18:56:52.000Z",
+      "summary": "Google va permettre de garder l'historique des services de recherche tout en refusant que votre activité serve à entraîner son IA. Voici ce qu'il faut savoir. Le post Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Google",
+        "IA",
+        "Privacy"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120469",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
+      "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
+      "date": "2026-12-01T18:29:03.000Z",
+      "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Logiciel",
+        "Windows",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
       "id": "https://www.it-connect.fr/?p=120457",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -90,9 +221,10 @@
       "date": "2026-12-01T15:18:00.000Z",
       "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l'essentiel. Le post Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token a été publié sur IT-Connect .",
       "categories": [
-        "IA",
+        "Entreprise",
         "Cloud",
-        "Confidentialité"
+        "Confidentialité",
+        "IA"
       ],
       "cves": []
     },
@@ -250,122 +382,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=119444",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
-      "link": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
-      "date": "2026-11-30T17:00:00.000Z",
-      "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le post Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail a été publié sur IT-Connect .",
-      "categories": [
-        "Self-Hosting & Open Source",
-        "E-mail",
-        "Gmail",
-        "Google",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120405",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
-      "link": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
-      "date": "2026-11-30T16:27:00.000Z",
-      "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Développeur",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120406",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-      "link": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-      "date": "2026-11-30T15:38:19.000Z",
-      "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "IA",
-        "Linux",
-        "Nvidia",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120386",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-      "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-      "date": "2026-11-30T07:44:14.000Z",
-      "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "Cybersécurité",
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120373",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-      "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-      "date": "2026-11-30T07:20:04.000Z",
-      "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Supervision"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120380",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
-      "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
-      "date": "2026-11-30T06:27:00.000Z",
-      "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Vulnérabilité",
-        "Wordpress"
-      ],
-      "cves": [
-        "CVE-2026-125812"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120377",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
-      "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
-      "date": "2026-11-30T06:02:58.000Z",
-      "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Fuite de données",
-        "Gestionnaire de mots de passe",
-        "Phishing"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -429,23 +445,6 @@
       "date": "2026-11-30T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120371",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
-      "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
-      "date": "2026-11-29T13:15:25.000Z",
-      "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné ! a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Azure",
-        "Cybersécurité",
-        "Microsoft",
-        "Vulnérabilité"
-      ],
       "cves": []
     },
     {
