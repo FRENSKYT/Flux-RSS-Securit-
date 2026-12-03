@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:01:33.677Z",
+  "generatedAt": "2026-12-03T16:45:49.002Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,173 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=120540",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
+      "link": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
+      "date": "2026-12-03T15:33:37.000Z",
+      "summary": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cyberattaque",
+        "Fuite de données",
+        "Gestionnaire de mots de passe"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120548",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+      "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+      "date": "2026-12-03T08:21:51.000Z",
+      "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité",
+        "IA"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120502",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+      "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
+      "date": "2026-12-03T05:32:00.000Z",
+      "summary": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Malware",
+        "MFA",
+        "Microsoft Store"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120536",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+      "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+      "date": "2026-12-02T20:27:58.000Z",
+      "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cloud",
+        "Cyberattaque",
+        "Cybersécurité",
+        "IA"
+      ],
+      "cves": []
+    },
+    {
       "id": "https://www.it-connect.fr/?p=120503",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -163,6 +330,94 @@
       "cves": [
         "CVE-2026-99362"
       ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
     },
     {
       "id": "https://www.it-connect.fr/?p=120473",
@@ -259,70 +514,6 @@
         "MFA",
         "Microsoft",
         "Mot de passe"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120434",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif",
-      "link": "https://www.it-connect.fr/google-authenticator-ios-27-plantage-version-5-2-3/",
-      "date": "2026-12-01T12:25:27.000Z",
-      "summary": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif a été publié sur IT-Connect .",
-      "categories": [
-        "Mobile",
-        "Bug",
-        "Google",
-        "iOS",
-        "MFA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=119107",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "IA : le guide pour débuter avec les outils de codage agentique",
-      "link": "https://www.it-connect.fr/ia-llm-guide-debuter-avec-les-outils-de-codage-agentique/",
-      "date": "2026-12-01T08:45:00.000Z",
-      "summary": "Qu'est-ce qu'un outil de codage agentique ? Découvrez son fonctionnement, les différentes familles d'outils, leurs points communs et leurs différences. Le post IA : le guide pour débuter avec les outils de codage agentique a été publié sur IT-Connect .",
-      "categories": [
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120431",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace",
-      "link": "https://www.it-connect.fr/aws-quick-docs-sheets-slides-amazon/",
-      "date": "2026-12-01T08:23:00.000Z",
-      "summary": "AWS Quick (ex-Amazon Quick) lance Quick Docs, Sheets et Slides, où des agents IA éditent vos fichiers, face à Microsoft 365 et Google Workspace. Le post AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace a été publié sur IT-Connect .",
-      "categories": [
-        "Entreprise",
-        "Amazon",
-        "AWS",
-        "IA",
-        "Microsoft 365"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120418",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
-      "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
-      "date": "2026-12-01T05:57:43.000Z",
-      "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cloud",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Vulnérabilité"
       ],
       "cves": []
     },
@@ -569,63 +760,6 @@
       "cves": []
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Drupal (26 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-      "categories": [],
-      "cves": [
-        "CVE-2026-136716"
-      ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -644,118 +778,6 @@
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
       "date": "2026-11-26T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
-      "categories": [],
-      "cves": [
-        "CVE-2026-43600"
-      ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "categories": [],
       "cves": []
     },
@@ -785,17 +807,6 @@
         "CVE-2026-123633",
         "CVE-2026-123007"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
-      "date": "2026-11-17T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Mitel MiCollab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/",
@@ -1595,17 +1606,6 @@
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-003/",
       "date": "2024-04-17T00:00:00.000Z",
       "summary": "Depuis plus d’une décennie, les compétitions sportives internationales majeures font régulièrement l’objet d’attaques informatiques. Ces évènements, en raison de l’intérêt qu’ils suscitent chez des centaines de millions de personnes et des flux financiers importants qu’ils génèrent, constituent...",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "[MàJ] Vulnérabilité dans Palo Alto Networks GlobalProtect (12 avril 2024)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/",
-      "date": "2024-04-12T00:00:00.000Z",
-      "summary": "\\[Mise à jour du 10 mai 2024\\] Le CERT-FR est intervenu pour le traitement d'une compromission par rançongiciel au sein d'une entité française. Dans le cadre de cette attaque, la vulnérabilité a été exploitée pour ensuite réaliser une latéralisation dans le système d'information de la victime et...",
       "categories": [],
       "cves": []
     },
