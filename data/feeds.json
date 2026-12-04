@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:45:49.002Z",
+  "generatedAt": "2026-12-04T09:05:59.615Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,53 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120576",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
+      "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
+      "date": "2026-12-04T06:29:00.000Z",
+      "summary": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Logiciel",
+        "Mise à jour",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120575",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
+      "link": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
+      "date": "2026-12-04T05:54:21.000Z",
+      "summary": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+      "categories": [
+        "Entreprise",
+        "Open Source",
+        "Proxmox",
+        "Virtualisation"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120361",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
+      "link": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
+      "date": "2026-12-03T17:00:00.000Z",
+      "summary": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC a été publié sur IT-Connect .",
+      "categories": [
+        "Self-Hosting & Open Source",
+        "Android",
+        "Open Source"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=120540",
       "feed": "itconnect",
@@ -464,56 +511,6 @@
         "Logiciel",
         "Windows",
         "Windows 11"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120457",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token",
-      "link": "https://www.it-connect.fr/hetzner-inference-api-ia-europe/",
-      "date": "2026-12-01T15:18:00.000Z",
-      "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l'essentiel. Le post Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token a été publié sur IT-Connect .",
-      "categories": [
-        "Entreprise",
-        "Cloud",
-        "Confidentialité",
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120436",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
-      "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
-      "date": "2026-12-01T14:40:24.000Z",
-      "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Firefox",
-        "Privacy",
-        "Tor",
-        "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120426",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
-      "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
-      "date": "2026-12-01T13:40:02.000Z",
-      "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ? a été publié sur IT-Connect .",
-      "categories": [
-        "Microsoft 365",
-        "Entra ID",
-        "MFA",
-        "Microsoft",
-        "Mot de passe"
       ],
       "cves": []
     },
