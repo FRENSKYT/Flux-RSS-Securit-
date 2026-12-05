@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:14:40.110Z",
+  "generatedAt": "2026-12-05T09:31:30.961Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,21 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120644",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+      "date": "2026-12-05T07:00:00.000Z",
+      "summary": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=120647",
       "feed": "itconnect",
@@ -542,22 +557,6 @@
         "Logiciel - OS",
         "Cloud",
         "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120237",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
-      "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
-      "date": "2026-12-02T08:00:00.000Z",
-      "summary": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés a été publié sur IT-Connect .",
-      "categories": [
-        "Linux & Logiciels Libres",
-        "anssi",
-        "Deploiement",
-        "WAPT"
       ],
       "cves": []
     },
