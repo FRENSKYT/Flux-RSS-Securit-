@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:31:30.961Z",
+  "generatedAt": "2026-12-07T20:01:59.007Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,227 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=120234",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
+      "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
+      "date": "2026-12-07T17:00:00.000Z",
+      "summary": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory a été publié sur IT-Connect .",
+      "categories": [
+        "Administration Active Directory",
+        "Sécurité & Durcissement AD",
+        "Active Directory",
+        "Cybersécurité",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120772",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
+      "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+      "date": "2026-12-07T15:49:26.000Z",
+      "summary": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "teamviewer",
+        "Vulnérabilités"
+      ],
+      "cves": [
+        "CVE-2026-125690"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120765",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
+      "link": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
+      "date": "2026-12-07T15:17:33.000Z",
+      "summary": "L'agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe. Le post L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard a été publié sur IT-Connect .",
+      "categories": [
+        "Entreprise"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120720",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet",
+      "link": "https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/",
+      "date": "2026-12-07T13:44:08.000Z",
+      "summary": "Wireshark 5.0 est disponible et c'est la première version majeure depuis 2022. Nouveauté phare : associer chaque paquet au processus qui l'a envoyé ou reçu. Le post Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Open Source",
+        "Réseau",
+        "wireshark"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120716",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
+      "link": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
+      "date": "2026-12-07T12:36:00.000Z",
+      "summary": "OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée. Le post OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120705",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
+      "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
+      "date": "2026-12-07T10:20:00.000Z",
+      "summary": "ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir. Le post ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent ! a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "IA",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120715",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
+      "link": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
+      "date": "2026-12-07T09:41:00.000Z",
+      "summary": "Keystone est un projet open source qui se fait passer pour l'AI Key d'Ubiquiti et apporte l'IA locale à UniFi Protect, le tout gratuitement. Le post UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Caméra",
+        "IA",
+        "Open Source",
+        "Vidéosurveillance"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120721",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
+      "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
+      "date": "2026-12-07T09:01:11.000Z",
+      "summary": "Fortnite est jouable sous Linux en bêta grâce à Easy Anti-Cheat v2 : Secure Boot, TPM 2.0 et eBPF exigés, mais pas de compatibilité Steam Deck. Le post Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Gaming",
+        "Linux"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120714",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
+      "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
+      "date": "2026-12-07T08:37:44.000Z",
+      "summary": "OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir. Le post OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384 a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité",
+        "SSH"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120701",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
+      "link": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
+      "date": "2026-12-07T07:40:30.000Z",
+      "summary": "Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées. Le post Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027 a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Chiffrement",
+        "Cryptographie",
+        "HTTPS",
+        "Let's Encrypt"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-145693"
+      ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-145693"
+      ]
+    },
+    {
       "id": "https://www.it-connect.fr/?p=120644",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -162,38 +383,6 @@
       "cves": [
         "CVE-2026-139281"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120576",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
-      "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
-      "date": "2026-12-04T06:29:00.000Z",
-      "summary": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Logiciel",
-        "Mise à jour",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120575",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
-      "link": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
-      "date": "2026-12-04T05:54:21.000Z",
-      "summary": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés ! a été publié sur IT-Connect .",
-      "categories": [
-        "Entreprise",
-        "Open Source",
-        "Proxmox",
-        "Virtualisation"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
@@ -330,72 +519,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=120361",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
-      "link": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
-      "date": "2026-12-03T17:00:00.000Z",
-      "summary": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC a été publié sur IT-Connect .",
-      "categories": [
-        "Self-Hosting & Open Source",
-        "Android",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120540",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
-      "link": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
-      "date": "2026-12-03T15:33:37.000Z",
-      "summary": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cyberattaque",
-        "Fuite de données",
-        "Gestionnaire de mots de passe"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120548",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
-      "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
-      "date": "2026-12-03T08:21:51.000Z",
-      "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "Cybersécurité",
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120502",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
-      "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
-      "date": "2026-12-03T05:32:00.000Z",
-      "summary": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Malware",
-        "MFA",
-        "Microsoft Store"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -492,72 +615,6 @@
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120536",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-      "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
-      "date": "2026-12-02T20:27:58.000Z",
-      "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cloud",
-        "Cyberattaque",
-        "Cybersécurité",
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120503",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
-      "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
-      "date": "2026-12-02T12:26:47.000Z",
-      "summary": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Linux",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-98232"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120506",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-      "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
-      "date": "2026-12-02T08:54:00.000Z",
-      "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Fuite de données"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120476",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
-      "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
-      "date": "2026-12-02T08:23:20.000Z",
-      "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Cloud",
-        "Open Source"
-      ],
       "cves": []
     },
     {
@@ -704,39 +761,6 @@
       "cves": []
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-      "date": "2026-11-30T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-      "date": "2026-11-30T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-      "date": "2026-11-30T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -770,15 +794,18 @@
       "cves": []
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-      "feed": "securite",
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+      "feed": "alertes",
       "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-      "date": "2026-11-27T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "title": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+      "date": "2026-11-18T00:00:00.000Z",
+      "summary": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
       "categories": [],
-      "cves": []
+      "cves": [
+        "CVE-2026-123633",
+        "CVE-2026-123007"
+      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
@@ -791,20 +818,6 @@
       "categories": [],
       "cves": [
         "CVE-2026-114938"
-      ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-      "date": "2026-11-18T00:00:00.000Z",
-      "summary": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
-      "categories": [],
-      "cves": [
-        "CVE-2026-123633",
-        "CVE-2026-123007"
       ]
     },
     {
@@ -1550,19 +1563,6 @@
       "summary": "Les attaques à but de déstabilisation constituent des menaces informatiques qui visent de manière récurrente les grands évènements sportifs. Si elles prennent souvent la forme d’attaques par déni de service distribué (DDoS) ou de défigurations de sites Web, elles peuvent aussi passer par des...",
       "categories": [],
       "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans OpenSSH (01 juillet 2024)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/",
-      "date": "2024-07-01T00:00:00.000Z",
-      "summary": "Le 1 juillet 2024, OpenSSH a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-6387. Cette vulnérabilité permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les privilèges *root*. L'éditeur précise que les versions 8.5p1 à 9.7p1 sont...",
-      "categories": [],
-      "cves": [
-        "CVE-2024-6387"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-006/",
