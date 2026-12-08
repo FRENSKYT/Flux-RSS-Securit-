@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:01:59.007Z",
+  "generatedAt": "2026-12-08T06:50:00.629Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,58 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120653",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
+      "link": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
+      "date": "2026-12-08T06:00:00.000Z",
+      "summary": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender. Le post Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows a été publié sur IT-Connect .",
+      "categories": [
+        "Entreprise",
+        "IA",
+        "intune",
+        "Microsoft",
+        "Windows"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120794",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+      "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
+      "date": "2026-12-08T05:20:00.000Z",
+      "summary": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Telegram",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120793",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+      "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+      "date": "2026-12-07T20:45:00.000Z",
+      "summary": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Exchange",
+        "Microsoft",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-145693"
+      ]
+    },
     {
       "id": "https://www.it-connect.fr/?p=120234",
       "feed": "itconnect",
@@ -333,56 +385,6 @@
         "Web"
       ],
       "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120562",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Arke : l’alternative open source à l’Explorateur de Windows",
-      "link": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
-      "date": "2026-12-04T15:00:00.000Z",
-      "summary": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke : l’alternative open source à l’Explorateur de Windows a été publié sur IT-Connect .",
-      "categories": [
-        "Astuces & logiciels",
-        "Open Source",
-        "Windows"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120635",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
-      "link": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
-      "date": "2026-12-04T12:34:07.000Z",
-      "summary": "Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir. Le post Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Docker",
-        "macOS",
-        "Virtualisation",
-        "Windows"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120584",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
-      "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
-      "date": "2026-12-04T10:31:45.000Z",
-      "summary": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6 a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Linux",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-139281"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
