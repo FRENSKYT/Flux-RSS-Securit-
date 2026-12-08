@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:50:00.629Z",
+  "generatedAt": "2026-12-08T19:18:17.851Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,98 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=120819",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+      "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
+      "date": "2026-12-08T12:26:00.000Z",
+      "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cloud",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Nvidia"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120803",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "ibou : le moteur de recherche français et souverain ouvre à tous",
+      "link": "https://www.it-connect.fr/ibou-moteur-recherche-francais/",
+      "date": "2026-12-08T09:39:00.000Z",
+      "summary": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le post ibou : le moteur de recherche français et souverain ouvre à tous a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Google",
+        "Internet"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=70304",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
+      "link": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/",
+      "date": "2026-12-08T09:19:38.000Z",
+      "summary": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le post Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
+      "categories": [
+        "Bons Plans"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120815",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
+      "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
+      "date": "2026-12-08T08:58:00.000Z",
+      "summary": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Malware",
+        "Windows"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120817",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
+      "link": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/",
+      "date": "2026-12-08T08:14:46.000Z",
+      "summary": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Android",
+        "Firefox",
+        "Privacy"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=119109",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
+      "link": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
+      "date": "2026-12-08T08:00:00.000Z",
+      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud a été publié sur IT-Connect .",
+      "categories": [
+        "Self-Hosting & Open Source",
+        "Nextcloud",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
       "id": "https://www.it-connect.fr/?p=120653",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -112,6 +204,83 @@
         "Telegram",
         "Vulnérabilité"
       ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+      "categories": [],
       "cves": []
     },
     {
@@ -230,72 +399,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=120715",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
-      "link": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
-      "date": "2026-12-07T09:41:00.000Z",
-      "summary": "Keystone est un projet open source qui se fait passer pour l'AI Key d'Ubiquiti et apporte l'IA locale à UniFi Protect, le tout gratuitement. Le post UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Caméra",
-        "IA",
-        "Open Source",
-        "Vidéosurveillance"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120721",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
-      "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
-      "date": "2026-12-07T09:01:11.000Z",
-      "summary": "Fortnite est jouable sous Linux en bêta grâce à Easy Anti-Cheat v2 : Secure Boot, TPM 2.0 et eBPF exigés, mais pas de compatibilité Steam Deck. Le post Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Gaming",
-        "Linux"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120714",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
-      "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
-      "date": "2026-12-07T08:37:44.000Z",
-      "summary": "OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir. Le post OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384 a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "Cybersécurité",
-        "SSH"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120701",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
-      "link": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
-      "date": "2026-12-07T07:40:30.000Z",
-      "summary": "Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées. Le post Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027 a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "Chiffrement",
-        "Cryptographie",
-        "HTTPS",
-        "Let's Encrypt"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
       "feed": "alertes",
       "source": "CERT-FR",
@@ -353,38 +456,6 @@
       "cves": [
         "CVE-2026-145693"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120644",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
-      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
-      "date": "2026-12-05T07:00:00.000Z",
-      "summary": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Windows 11"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120647",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
-      "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
-      "date": "2026-12-04T15:04:38.000Z",
-      "summary": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027 a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Chrome",
-        "Cybersécurité",
-        "Web"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
@@ -708,50 +779,6 @@
       "cves": []
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
-      "date": "2026-12-01T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-      "date": "2026-12-01T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
-      "date": "2026-12-01T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
-      "date": "2026-12-01T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -759,39 +786,6 @@
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
       "date": "2026-12-01T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-      "date": "2026-11-30T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-      "date": "2026-11-30T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-      "date": "2026-11-30T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
       "categories": [],
       "cves": []
     },
