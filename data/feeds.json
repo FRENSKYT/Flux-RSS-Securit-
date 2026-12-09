@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:18:17.851Z",
+  "generatedAt": "2026-12-09T04:14:05.423Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,23 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120914",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
+      "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
+      "date": "2026-12-08T21:23:11.000Z",
+      "summary": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Exchange",
+        "Microsoft",
+        "Patch Tuesday"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=120819",
       "feed": "itconnect",
@@ -379,22 +396,6 @@
         "Cybersécurité",
         "Microsoft",
         "Windows 11"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120705",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
-      "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
-      "date": "2026-12-07T10:20:00.000Z",
-      "summary": "ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir. Le post ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent ! a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IA",
-        "Vulnérabilité"
       ],
       "cves": []
     },
