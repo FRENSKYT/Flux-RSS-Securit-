@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:13:46.312Z",
+  "generatedAt": "2026-12-10T07:48:50.907Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,25 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=120976",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+      "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+      "date": "2026-12-10T06:00:37.000Z",
+      "summary": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270) a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Debian",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-136270"
+      ]
+    },
     {
       "id": "https://www.it-connect.fr/?p=120938",
       "feed": "itconnect",
@@ -544,21 +563,6 @@
         "Android",
         "Firefox",
         "Privacy"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=119109",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
-      "link": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
-      "date": "2026-12-08T08:00:00.000Z",
-      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud a été publié sur IT-Connect .",
-      "categories": [
-        "Self-Hosting & Open Source",
-        "Nextcloud",
-        "Open Source"
       ],
       "cves": []
     },
