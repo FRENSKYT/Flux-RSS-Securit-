@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:48:50.907Z",
+  "generatedAt": "2026-12-11T01:04:15.092Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,135 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=120629",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
+      "link": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
+      "date": "2026-12-10T17:00:00.000Z",
+      "summary": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le post UserLock : MFA sur Windows et contrôle des sessions Active Directory a été publié sur IT-Connect .",
+      "categories": [
+        "Sécurité & Durcissement AD",
+        "Active Directory",
+        "Cybersécurité",
+        "MFA",
+        "Windows"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121050",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates",
+      "link": "https://www.it-connect.fr/cloudflare-dns-1-1-1-1-belgique-blocage/",
+      "date": "2026-12-10T16:48:06.000Z",
+      "summary": "Le 2 janvier 2027, Cloudflare coupera son DNS 1.1.1.1 en Belgique plutôt que de bloquer des sites pirates, à la suite d'une décision obtenue par DAZN. Le post Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "cloudflare",
+        "DNS"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121038",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
+      "link": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
+      "date": "2026-12-10T12:40:43.000Z",
+      "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code. Le post Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Confidentialité",
+        "Développeur",
+        "IA",
+        "ProtonMail"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121031",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Windows 11 : Microsoft confirme que la mise à jour KB5135566 casse les appels Bluetooth",
+      "link": "https://www.it-connect.fr/kb5135566-bug-bluetooth-appels-mobile-connecte/",
+      "date": "2026-12-10T10:48:37.000Z",
+      "summary": "Microsoft confirme un bug lié à la mise à jour KB5135566 sur Windows 11 : les appels mains libres en Bluetooth échouent, notamment dans Mobile connecté. Le post Windows 11 : Microsoft confirme que la mise à jour KB5135566 casse les appels Bluetooth a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "bluetooth",
+        "Microsoft",
+        "Mise à jour",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120995",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
+      "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
+      "date": "2026-12-10T08:54:00.000Z",
+      "summary": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cloud",
+        "Cyberattaque",
+        "Cybersécurité",
+        "IAC"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120845",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création",
+      "link": "https://www.it-connect.fr/office-enregistrement-automatique-cloud-nouveaux-fichiers/",
+      "date": "2026-12-10T08:25:46.000Z",
+      "summary": "Word, Excel et PowerPoint pour Windows vont créer vos nouveaux fichiers dans le cloud, et l'enregistrement automatique sera activé dès la première seconde. Le post Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Microsoft",
+        "Microsoft 365",
+        "Office",
+        "OneDrive"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120913",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
+      "link": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
+      "date": "2026-12-10T07:58:00.000Z",
+      "summary": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID. Le post Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Fuite de données"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121004",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Signature électronique : ce que change le rachat de Signaturit par Namirial",
+      "link": "https://www.it-connect.fr/signature-electronique-ce-que-change-le-rachat-de-signaturit-par-namirial/",
+      "date": "2026-12-10T07:49:55.000Z",
+      "summary": "Namirial et Signaturit ne forment plus qu'une marque : ce qui change, ou non, pour les contrats signés, les API et le choix d'une signature électronique. Le post Signature électronique : ce que change le rachat de Signaturit par Namirial a été publié sur IT-Connect .",
+      "categories": [
+        "Entreprise"
+      ],
+      "cves": []
+    },
+    {
       "id": "https://www.it-connect.fr/?p=120976",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -99,6 +228,120 @@
       "cves": [
         "CVE-2026-136270"
       ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-131530"
+      ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-131530"
+      ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "categories": [],
+      "cves": []
     },
     {
       "id": "https://www.it-connect.fr/?p=120938",
@@ -197,45 +440,26 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=120912",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
-      "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
-      "date": "2026-12-09T06:13:08.000Z",
-      "summary": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026 a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Mise à jour",
-        "Windows 10"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120915",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
-      "link": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
-      "date": "2026-12-09T05:58:10.000Z",
-      "summary": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026. Le post Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026 a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Mise à jour",
-        "Windows 11"
-      ],
-      "cves": []
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer un contournement de l'authentification de l'interface de gestion et une exécution de code...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-147577"
+      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "feed": "alertes",
       "source": "CERT-FR",
-      "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "title": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "2026-12-09T00:00:00.000Z",
-      "summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf....",
+      "summary": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié...",
       "categories": [],
       "cves": [
         "CVE-2026-142748"
@@ -473,100 +697,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=120914",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
-      "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
-      "date": "2026-12-08T21:23:11.000Z",
-      "summary": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Exchange",
-        "Microsoft",
-        "Patch Tuesday"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120819",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
-      "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
-      "date": "2026-12-08T12:26:00.000Z",
-      "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cloud",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Nvidia"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120803",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "ibou : le moteur de recherche français et souverain ouvre à tous",
-      "link": "https://www.it-connect.fr/ibou-moteur-recherche-francais/",
-      "date": "2026-12-08T09:39:00.000Z",
-      "summary": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le post ibou : le moteur de recherche français et souverain ouvre à tous a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "Google",
-        "Internet"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=70304",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-      "link": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/",
-      "date": "2026-12-08T09:19:38.000Z",
-      "summary": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le post Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
-      "categories": [
-        "Bons Plans"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120815",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
-      "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
-      "date": "2026-12-08T08:58:00.000Z",
-      "summary": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Malware",
-        "Windows"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120817",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
-      "link": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/",
-      "date": "2026-12-08T08:14:46.000Z",
-      "summary": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés ! a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Android",
-        "Firefox",
-        "Privacy"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -657,17 +787,6 @@
       ]
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-      "date": "2026-12-07T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -703,96 +822,6 @@
       ]
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
-      "categories": [],
-      "cves": [
-        "CVE-2026-139934"
-      ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
       "feed": "alertes",
       "source": "CERT-FR",
@@ -802,19 +831,6 @@
       "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
       "categories": [],
       "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "date": "2026-11-18T00:00:00.000Z",
-      "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
-      "categories": [],
-      "cves": [
-        "CVE-2026-114938"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
@@ -828,6 +844,19 @@
       "cves": [
         "CVE-2026-123633",
         "CVE-2026-123007"
+      ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+      "date": "2026-11-18T00:00:00.000Z",
+      "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-114938"
       ]
     },
     {
@@ -1504,17 +1533,6 @@
       ]
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/",
-      "date": "2024-09-27T00:00:00.000Z",
-      "summary": "**[Mise à jour du 10 octobre 2024]** Le 28 septembre 2024, Elastic Security Labs a publié des règles de détection au format propriétaire de l'éditeur (cf. section Documentation), qui sont confirmées par les analyses du CERT-FR pour la détection des attaques connues. **[Publication initiale]** De...",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-009/",
       "feed": "menaces",
       "source": "CERT-FR",
@@ -1524,19 +1542,6 @@
       "summary": "L’année 2023 et le début de l’année 2024 ont été marqués par de nombreux incidents ciblant des entités du secteur social gérant des données à caractère personnel. Compte tenu des impacts qu’ont eu ces exfiltrations de données, le CERT-FR propose un retour d’expérience sur la gestion de ces...",
       "categories": [],
       "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans SonicWall (10 septembre 2024)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/",
-      "date": "2024-09-10T00:00:00.000Z",
-      "summary": "Le 22 août 2024, Sonicwall a publié un correctif concernant la vulnérabilité critique CVE-2024-40766 affectant les pare-feux Sonicwall génération 5, 6 et 7. Cette vulnérabilité, de type contrôle d'accès défaillant, permet à un attaquant de provoquer un déni de service à distance, une atteinte à...",
-      "categories": [],
-      "cves": [
-        "CVE-2024-40766"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-008/",
