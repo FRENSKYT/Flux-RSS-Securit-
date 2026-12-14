@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:52:53.315Z",
+  "generatedAt": "2026-12-14T23:07:36.369Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,133 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121244",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
+      "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
+      "date": "2026-12-14T18:13:32.000Z",
+      "summary": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Fuite de données",
+        "PDF",
+        "Phishing"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121233",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+      "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
+      "date": "2026-12-14T17:18:08.000Z",
+      "summary": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "E-mail",
+        "Microsoft 365",
+        "Phishing"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=119915",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
+      "link": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
+      "date": "2026-12-14T17:00:00.000Z",
+      "summary": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init a été publié sur IT-Connect .",
+      "categories": [
+        "Proxmox VE",
+        "Proxmox",
+        "Windows Server 2025"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120916",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026",
+      "link": "https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/",
+      "date": "2026-12-14T14:49:27.000Z",
+      "summary": "NemesIIS, zero-day IIS, PowerShell durci : voici les mises à jour de décembre 2026 à installer sur Windows Server, sans oublier celle de .NET Framework. Le post Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026 a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "IIS",
+        "Microsoft",
+        "Mise à jour",
+        "Windows Server"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121167",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
+      "link": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/",
+      "date": "2026-12-14T10:23:45.000Z",
+      "summary": "Le 13 décembre 2026, une panne d'Azure Storage liée à l'agent RDAgent a perturbé VM, bases SQL et Key Vault pendant plus de 11 heures. Voici ce que l'on sait. Le post Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel a été publié sur IT-Connect .",
+      "categories": [
+        "Entreprise",
+        "Azure",
+        "Cloud",
+        "Microsoft",
+        "Panne"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121160",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
+      "link": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
+      "date": "2026-12-14T08:51:50.000Z",
+      "summary": "WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir. Le post WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Azure",
+        "Linux",
+        "Microsoft",
+        "WSL"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121146",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
+      "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
+      "date": "2026-12-14T08:05:03.000Z",
+      "summary": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez ! a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Smart Home",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+      "categories": [],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=120745",
       "feed": "itconnect",
@@ -386,122 +513,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=120629",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
-      "link": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
-      "date": "2026-12-10T17:00:00.000Z",
-      "summary": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le post UserLock : MFA sur Windows et contrôle des sessions Active Directory a été publié sur IT-Connect .",
-      "categories": [
-        "Sécurité & Durcissement AD",
-        "Active Directory",
-        "Cybersécurité",
-        "MFA",
-        "Windows"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121050",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates",
-      "link": "https://www.it-connect.fr/cloudflare-dns-1-1-1-1-belgique-blocage/",
-      "date": "2026-12-10T16:48:06.000Z",
-      "summary": "Le 2 janvier 2027, Cloudflare coupera son DNS 1.1.1.1 en Belgique plutôt que de bloquer des sites pirates, à la suite d'une décision obtenue par DAZN. Le post Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "cloudflare",
-        "DNS"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121038",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
-      "link": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
-      "date": "2026-12-10T12:40:43.000Z",
-      "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code. Le post Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Confidentialité",
-        "Développeur",
-        "IA",
-        "ProtonMail"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121031",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows 11 : Microsoft confirme que la mise à jour KB5135566 casse les appels Bluetooth",
-      "link": "https://www.it-connect.fr/kb5135566-bug-bluetooth-appels-mobile-connecte/",
-      "date": "2026-12-10T10:48:37.000Z",
-      "summary": "Microsoft confirme un bug lié à la mise à jour KB5135566 sur Windows 11 : les appels mains libres en Bluetooth échouent, notamment dans Mobile connecté. Le post Windows 11 : Microsoft confirme que la mise à jour KB5135566 casse les appels Bluetooth a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "bluetooth",
-        "Microsoft",
-        "Mise à jour",
-        "Windows 11"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120995",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
-      "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
-      "date": "2026-12-10T08:54:00.000Z",
-      "summary": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cloud",
-        "Cyberattaque",
-        "Cybersécurité",
-        "IAC"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120845",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création",
-      "link": "https://www.it-connect.fr/office-enregistrement-automatique-cloud-nouveaux-fichiers/",
-      "date": "2026-12-10T08:25:46.000Z",
-      "summary": "Word, Excel et PowerPoint pour Windows vont créer vos nouveaux fichiers dans le cloud, et l'enregistrement automatique sera activé dès la première seconde. Le post Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Microsoft 365",
-        "Office",
-        "OneDrive"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120913",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
-      "link": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
-      "date": "2026-12-10T07:58:00.000Z",
-      "summary": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID. Le post Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Fuite de données"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
       "feed": "alertes",
       "source": "CERT-FR",
@@ -635,22 +646,11 @@
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "2026-12-09T00:00:00.000Z",
-      "summary": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourner des...",
+      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a...",
       "categories": [],
       "cves": [
         "CVE-2026-105519"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
