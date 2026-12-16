@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:51:56.175Z",
+  "generatedAt": "2026-12-16T18:38:46.094Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,118 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=121323",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+      "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+      "date": "2026-12-16T17:49:00.000Z",
+      "summary": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Développeur",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121325",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+      "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+      "date": "2026-12-16T16:57:00.000Z",
+      "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ? a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Linux",
+        "Open Source",
+        "Virtualbox",
+        "Virtualisation"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121238",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+      "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+      "date": "2026-12-16T16:24:13.000Z",
+      "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant a été publié sur IT-Connect .",
+      "categories": [
+        "Sécurité & Durcissement AD",
+        "Active Directory",
+        "Cybersécurité",
+        "Mots de passe"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121339",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
+      "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
+      "date": "2026-12-16T16:00:00.000Z",
+      "summary": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix. Le post Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK a été publié sur IT-Connect .",
+      "categories": [
+        "Bons Plans",
+        "Bon plan",
+        "Smart Home",
+        "WeLock"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121316",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+      "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+      "date": "2026-12-16T15:17:26.000Z",
+      "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Cybersécurité",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121296",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+      "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+      "date": "2026-12-16T11:12:00.000Z",
+      "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "anssi",
+        "Chiffrement",
+        "Cybersécurité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120957",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
+      "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
+      "date": "2026-12-16T10:35:02.000Z",
+      "summary": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon. Le post Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max a été publié sur IT-Connect .",
+      "categories": [
+        "Bons Plans",
+        "Bon plan",
+        "mini PC",
+        "VZMORE"
+      ],
+      "cves": []
+    },
+    {
       "id": "https://www.it-connect.fr/?p=121315",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -144,6 +256,28 @@
       "categories": [
         "Matériel"
       ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+      "date": "2026-12-16T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+      "date": "2026-12-16T00:00:00.000Z",
+      "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+      "categories": [],
       "cves": []
     },
     {
@@ -214,122 +348,14 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=121250",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
-      "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
-      "date": "2026-12-15T06:00:48.000Z",
-      "summary": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Claude",
-        "Cybersécurité",
-        "Développeur",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-140097"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121244",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-      "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
-      "date": "2026-12-14T18:13:32.000Z",
-      "summary": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Fuite de données",
-        "PDF",
-        "Phishing"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121233",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
-      "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
-      "date": "2026-12-14T17:18:08.000Z",
-      "summary": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "E-mail",
-        "Microsoft 365",
-        "Phishing"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=119915",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
-      "link": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
-      "date": "2026-12-14T17:00:00.000Z",
-      "summary": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init a été publié sur IT-Connect .",
-      "categories": [
-        "Proxmox VE",
-        "Proxmox",
-        "Windows Server 2025"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120916",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026",
-      "link": "https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/",
-      "date": "2026-12-14T14:49:27.000Z",
-      "summary": "NemesIIS, zero-day IIS, PowerShell durci : voici les mises à jour de décembre 2026 à installer sur Windows Server, sans oublier celle de .NET Framework. Le post Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026 a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "IIS",
-        "Microsoft",
-        "Mise à jour",
-        "Windows Server"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121167",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
-      "link": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/",
-      "date": "2026-12-14T10:23:45.000Z",
-      "summary": "Le 13 décembre 2026, une panne d'Azure Storage liée à l'agent RDAgent a perturbé VM, bases SQL et Key Vault pendant plus de 11 heures. Voici ce que l'on sait. Le post Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel a été publié sur IT-Connect .",
-      "categories": [
-        "Entreprise",
-        "Azure",
-        "Cloud",
-        "Microsoft",
-        "Panne"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121160",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
-      "link": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
-      "date": "2026-12-14T08:51:50.000Z",
-      "summary": "WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir. Le post WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés ! a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Azure",
-        "Linux",
-        "Microsoft",
-        "WSL"
-      ],
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+      "date": "2026-12-15T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
       "cves": []
     },
     {
@@ -644,55 +670,11 @@
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "2026-12-09T00:00:00.000Z",
-      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a...",
+      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a publié...",
       "categories": [],
       "cves": [
         "CVE-2026-105519"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
@@ -825,6 +807,17 @@
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
       "date": "2026-12-02T00:00:00.000Z",
       "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "date": "2026-11-25T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "categories": [],
       "cves": []
     },
