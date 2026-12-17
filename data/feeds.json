@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:38:46.094Z",
+  "generatedAt": "2026-12-17T06:51:42.833Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,23 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121357",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+      "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+      "date": "2026-12-17T05:58:15.000Z",
+      "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Apple",
+        "Cybersécurité",
+        "iPhone",
+        "OpenAI"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121323",
       "feed": "itconnect",
@@ -328,22 +345,6 @@
         "Microsoft",
         "Open Source",
         "Teams"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121258",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
-      "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
-      "date": "2026-12-15T06:49:00.000Z",
-      "summary": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Ransomware"
       ],
       "cves": []
     },
