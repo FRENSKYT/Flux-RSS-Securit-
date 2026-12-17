@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:51:42.833Z",
+  "generatedAt": "2026-12-17T13:57:47.209Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,40 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=120439",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+      "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+      "date": "2026-12-17T08:15:00.000Z",
+      "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer a été publié sur IT-Connect .",
+      "categories": [
+        "Blue Team",
+        "IA",
+        "Cybersécurité",
+        "Sécurité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121387",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+      "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+      "date": "2026-12-17T08:10:28.000Z",
+      "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "BDD",
+        "Cybersécurité",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-127507"
+      ]
+    },
+    {
       "id": "https://www.it-connect.fr/?p=121357",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -96,6 +130,41 @@
         "iPhone",
         "OpenAI"
       ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+      "categories": [],
       "cves": []
     },
     {
@@ -311,40 +380,6 @@
         "Proxmox",
         "Sauvegarde",
         "Synology"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121257",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
-      "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
-      "date": "2026-12-15T13:55:00.000Z",
-      "summary": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Apple",
-        "Cybersécurité",
-        "iOS",
-        "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121241",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
-      "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
-      "date": "2026-12-15T12:50:52.000Z",
-      "summary": "Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur. Le post Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Linux",
-        "Microsoft",
-        "Open Source",
-        "Teams"
       ],
       "cves": []
     },
@@ -671,33 +706,11 @@
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "2026-12-09T00:00:00.000Z",
-      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a publié...",
+      "summary": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
       "categories": [],
       "cves": [
-        "CVE-2026-105519"
+        "CVE-2026-142748"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
@@ -834,6 +847,19 @@
       "cves": []
     },
     {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+      "date": "2026-11-18T00:00:00.000Z",
+      "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+      "categories": [],
+      "cves": [
+        "CVE-2026-114938"
+      ]
+    },
+    {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
       "feed": "alertes",
       "source": "CERT-FR",
@@ -845,19 +871,6 @@
       "cves": [
         "CVE-2026-123633",
         "CVE-2026-123007"
-      ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "date": "2026-11-18T00:00:00.000Z",
-      "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
-      "categories": [],
-      "cves": [
-        "CVE-2026-114938"
       ]
     },
     {
@@ -1482,17 +1495,6 @@
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-011/",
       "date": "2024-11-28T00:00:00.000Z",
       "summary": "En 2024, le secteur de l'eau a fait l'objet d'une attention particulière des attaquants informatiques notamment dans le contexte des Jeux Olympiques et Paralympiques 2024 et de l'importance portée à la qualité de l'eau de la Seine. A plusieurs reprises au cours de l'année, des groupes...",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-015/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "[MàJ] Multiples vulnérabilités sur l'interface d'administration des équipements Palo Alto Networks (15 novembre 2024)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-015/",
-      "date": "2024-11-15T00:00:00.000Z",
-      "summary": "Le 8 novembre 2024, Palo Alto Networks a publié un avis de sécurité relatif à une vulnérabilité critique dans certains pare-feux Palo Alto Networks. Elle permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur l'interface d'administration des équipements. L'éditeur...",
       "categories": [],
       "cves": []
     },
