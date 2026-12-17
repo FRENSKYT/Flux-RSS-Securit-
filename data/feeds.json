@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:57:47.209Z",
+  "generatedAt": "2026-12-17T18:52:59.187Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,24 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121390",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+      "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+      "date": "2026-12-17T15:08:21.000Z",
+      "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Fortinet",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-142383"
+      ]
+    },
     {
       "id": "https://www.it-connect.fr/?p=120439",
       "feed": "itconnect",
@@ -364,23 +382,6 @@
       "date": "2026-12-16T00:00:00.000Z",
       "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120870",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
-      "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
-      "date": "2026-12-15T16:00:00.000Z",
-      "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ? a été publié sur IT-Connect .",
-      "categories": [
-        "Proxmox VE",
-        "Tests",
-        "Proxmox",
-        "Sauvegarde",
-        "Synology"
-      ],
       "cves": []
     },
     {
