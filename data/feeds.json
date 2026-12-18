@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:39:42.993Z",
+  "generatedAt": "2026-12-18T19:28:23.522Z",
   "feeds": [
     {
       "id": "alertes",
@@ -93,6 +93,28 @@
       "cves": [
         "CVE-2026-152654"
       ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "categories": [],
+      "cves": []
     },
     {
       "id": "https://www.it-connect.fr/?p=121390",
@@ -747,28 +769,6 @@
       "cves": [
         "CVE-2026-142748"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
