@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:28:23.522Z",
+  "generatedAt": "2026-12-21T20:25:00.899Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,90 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121442",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+      "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+      "date": "2026-12-21T19:07:00.000Z",
+      "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Apache",
+        "Cybersécurité",
+        "PHP",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-151113",
+        "CVE-2026-150630"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121463",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+      "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+      "date": "2026-12-21T18:10:00.000Z",
+      "summary": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google. Le post Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Confidentialité",
+        "IA",
+        "ProtonMail"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121438",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+      "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+      "date": "2026-12-21T17:30:53.000Z",
+      "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Authentification",
+        "Cybersécurité",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-127227"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=118982",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
+      "link": "https://www.it-connect.fr/netbird-synology-client-docker/",
+      "date": "2026-12-21T17:01:35.000Z",
+      "summary": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer. Le post NAS Synology : comment le connecter à un réseau NetBird avec Docker ? a été publié sur IT-Connect .",
+      "categories": [
+        "Stockage & NAS",
+        "Docker",
+        "NAS",
+        "Synology",
+        "VPN",
+        "WireGuard",
+        "Zero Trust"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "feed": "menaces",
+      "source": "CERT-FR",
+      "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "date": "2026-12-21T00:00:00.000Z",
+      "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
+      "categories": [],
+      "cves": []
+    },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
       "feed": "alertes",
@@ -351,71 +435,6 @@
         "Bon plan",
         "mini PC",
         "VZMORE"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121315",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-      "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-      "date": "2026-12-16T06:58:00.000Z",
-      "summary": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IIS",
-        "Microsoft",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121301",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
-      "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
-      "date": "2026-12-16T06:29:00.000Z",
-      "summary": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés. Le post Lyria 4 : Google veut faire de son IA un vrai producteur de musique a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "Google",
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121303",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-      "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-      "date": "2026-12-16T05:53:40.000Z",
-      "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "ONLYOFFICE",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-142119"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121305",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
-      "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
-      "date": "2026-12-16T05:00:00.000Z",
-      "summary": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC. Le post Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner a été publié sur IT-Connect .",
-      "categories": [
-        "Matériel"
       ],
       "cves": []
     },
@@ -834,7 +853,7 @@
       "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
       "date": "2026-12-02T00:00:00.000Z",
-      "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
+      "summary": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
       "categories": [],
       "cves": []
     },
@@ -1201,17 +1220,6 @@
       ]
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
-      "feed": "menaces",
-      "source": "CERT-FR",
-      "title": "Téléphones mobiles : État de la menace depuis 2015 (26 novembre 2025)",
-      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
-      "date": "2025-11-26T00:00:00.000Z",
-      "summary": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement informatique, et bien que de nouvelles mesures de...",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/",
       "feed": "menaces",
       "source": "CERT-FR",
@@ -1219,6 +1227,17 @@
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/",
       "date": "2025-11-26T00:00:00.000Z",
       "summary": "Version française: 🇫🇷 Mobile phones are an integral part of everyday life. Their use in every aspect of life, personal as well as professional, makes them a prime target for malicious actors. Mobile phones actually offer unique opportunities for attackers, stemming from their specific use and...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
+      "feed": "menaces",
+      "source": "CERT-FR",
+      "title": "Téléphones mobiles : État de la menace depuis 2015 (26 novembre 2025)",
+      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
+      "date": "2025-11-26T00:00:00.000Z",
+      "summary": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement informatique, et bien que de nouvelles mesures de...",
       "categories": [],
       "cves": []
     },
@@ -1432,17 +1451,6 @@
       "cves": []
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
-      "feed": "menaces",
-      "source": "CERT-FR",
-      "title": "🇬🇧 Cyber Threat Overview 2024 (11 mars 2025)",
-      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
-      "date": "2025-03-11T00:00:00.000Z",
-      "summary": "Version française: 🇫🇷 In this fourth edition of the Cyber Threat Overview, The French Cybersecurity Agency (ANSSI) addresses prevalent cybersecurity threats and the pivotal incidents which occurred in 2024. In line with the previous years, ANSSI estimates that attackers associated with the...",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-003/",
       "feed": "menaces",
       "source": "CERT-FR",
@@ -1450,6 +1458,17 @@
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-003/",
       "date": "2025-03-11T00:00:00.000Z",
       "summary": "English version : 🇬🇧 Dans cette quatrième édition du panorama de la menace, l’Agence nationale de la sécurité des systèmes d’information (ANSSI) revient sur les grandes tendances de la menace informatique ainsi que sur les éléments et incidents marquants dont elle a eu connaissance en 2024. Dans...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
+      "feed": "menaces",
+      "source": "CERT-FR",
+      "title": "🇬🇧 Cyber Threat Overview 2024 (11 mars 2025)",
+      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
+      "date": "2025-03-11T00:00:00.000Z",
+      "summary": "Version française: 🇫🇷 In this fourth edition of the Cyber Threat Overview, The French Cybersecurity Agency (ANSSI) addresses prevalent cybersecurity threats and the pivotal incidents which occurred in 2024. In line with the previous years, ANSSI estimates that attackers associated with the...",
       "categories": [],
       "cves": []
     },
@@ -1687,17 +1706,6 @@
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-006/",
       "date": "2023-09-15T00:00:00.000Z",
       "summary": "Contexte Le Bureau fédéral d'enquête américain (FBI) a effectué le 26 août 2023 une opération de démantèlement et de désinfection du réseau de machines zombies ou botnet Qakbot (aussi appelé Qbot), en lien avec les autorités allemandes, néerlandaises, britanniques et françaises. En France,...",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-005/",
-      "feed": "menaces",
-      "source": "CERT-FR",
-      "title": "Grands évènements sportifs - Évaluation de la menace 2023 (30 août 2023)",
-      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-005/",
-      "date": "2023-08-30T00:00:00.000Z",
-      "summary": "Depuis plus d’une décennie, les compétitions sportives internationales majeures font régulièrement l’objet d’attaques informatiques. Ces évènements, en raison de l’intérêt qu’ils suscitent chez des centaines de millions de personnes et des flux financiers importants qu’ils génèrent, constituent...",
       "categories": [],
       "cves": []
     },
