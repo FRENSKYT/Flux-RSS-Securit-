@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:21:45.607Z",
+  "generatedAt": "2026-12-22T17:04:01.044Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,56 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=121520",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+      "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+      "date": "2026-12-22T16:15:00.000Z",
+      "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Réseau",
+        "Routeur",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=56776",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+      "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
+      "date": "2026-12-22T15:52:17.000Z",
+      "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC. Le post Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
+      "categories": [
+        "Bons Plans",
+        "Bon plan"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121523",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+      "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+      "date": "2026-12-22T15:30:27.000Z",
+      "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459) a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Apple",
+        "Cybersécurité",
+        "iOS",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-145459"
+      ]
+    },
+    {
       "id": "https://www.it-connect.fr/?p=118041",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -163,6 +213,50 @@
         "IA",
         "Microsoft 365"
       ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "categories": [],
       "cves": []
     },
     {
@@ -286,25 +380,6 @@
       ]
     },
     {
-      "id": "https://www.it-connect.fr/?p=118982",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
-      "link": "https://www.it-connect.fr/netbird-synology-client-docker/",
-      "date": "2026-12-21T17:01:35.000Z",
-      "summary": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer. Le post NAS Synology : comment le connecter à un réseau NetBird avec Docker ? a été publié sur IT-Connect .",
-      "categories": [
-        "Stockage & NAS",
-        "Docker",
-        "NAS",
-        "Synology",
-        "VPN",
-        "WireGuard",
-        "Zero Trust"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
       "feed": "menaces",
       "source": "CERT-FR",
@@ -348,40 +423,6 @@
       "date": "2026-12-18T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121390",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-      "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-      "date": "2026-12-17T15:08:21.000Z",
-      "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Fortinet",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-142383"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120439",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-      "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-      "date": "2026-12-17T08:15:00.000Z",
-      "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer a été publié sur IT-Connect .",
-      "categories": [
-        "Blue Team",
-        "IA",
-        "Cybersécurité",
-        "Sécurité"
-      ],
       "cves": []
     },
     {
@@ -791,50 +832,6 @@
       "cves": [
         "CVE-2026-142748"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
