@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:04:01.044Z",
+  "generatedAt": "2026-12-22T22:16:55.470Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,72 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121588",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+      "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+      "date": "2026-12-22T21:59:00.000Z",
+      "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Fuite de données"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121422",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
+      "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
+      "date": "2026-12-22T20:00:00.000Z",
+      "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse a été publié sur IT-Connect .",
+      "categories": [
+        "Tests",
+        "Hardware",
+        "mini PC",
+        "Review",
+        "Test"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121569",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
+      "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
+      "date": "2026-12-22T19:32:00.000Z",
+      "summary": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité",
+        "WhatsApp"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=120767",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
+      "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
+      "date": "2026-12-22T19:00:00.000Z",
+      "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits a été publié sur IT-Connect .",
+      "categories": [
+        "Microsoft 365",
+        "Copilot",
+        "IA",
+        "Microsoft"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121520",
       "feed": "itconnect",
@@ -307,77 +373,6 @@
         "Open Source"
       ],
       "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121174",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
-      "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
-      "date": "2026-12-21T20:28:07.000Z",
-      "summary": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "VPN",
-        "WireGuard"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121442",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-      "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-      "date": "2026-12-21T19:07:00.000Z",
-      "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Apache",
-        "Cybersécurité",
-        "PHP",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-151113",
-        "CVE-2026-150630"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121463",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
-      "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
-      "date": "2026-12-21T18:10:00.000Z",
-      "summary": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google. Le post Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "Confidentialité",
-        "IA",
-        "ProtonMail"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121438",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-      "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-      "date": "2026-12-21T17:30:53.000Z",
-      "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Authentification",
-        "Cybersécurité",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-127227"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
