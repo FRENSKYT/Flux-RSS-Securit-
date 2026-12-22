@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:18:11.245Z",
+  "generatedAt": "2026-12-22T09:21:45.607Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,73 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=118041",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
+      "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
+      "date": "2026-12-22T08:45:00.000Z",
+      "summary": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc. Le post Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande a été publié sur IT-Connect .",
+      "categories": [
+        "Commandes et Système",
+        "Linux",
+        "SMTP"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121157",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
+      "link": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
+      "date": "2026-12-22T08:45:00.000Z",
+      "summary": "Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point ! Le post Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ? a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Chiffrement",
+        "Cryptographie",
+        "Docker",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121492",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+      "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
+      "date": "2026-12-22T07:13:00.000Z",
+      "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121381",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
+      "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
+      "date": "2026-12-22T06:00:00.000Z",
+      "summary": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Confidentialité",
+        "Cybersécurité",
+        "IA",
+        "OpenAI"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121506",
       "feed": "itconnect",
@@ -318,41 +385,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=121387",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-      "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-      "date": "2026-12-17T08:10:28.000Z",
-      "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "BDD",
-        "Cybersécurité",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-127507"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121357",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-      "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-      "date": "2026-12-17T05:58:15.000Z",
-      "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Apple",
-        "Cybersécurité",
-        "iPhone",
-        "OpenAI"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
       "feed": "alertes",
       "source": "CERT-FR",
@@ -407,38 +439,6 @@
       "date": "2026-12-17T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121323",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
-      "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
-      "date": "2026-12-16T17:49:00.000Z",
-      "summary": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Développeur",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121325",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
-      "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
-      "date": "2026-12-16T16:57:00.000Z",
-      "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ? a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Linux",
-        "Open Source",
-        "Virtualbox",
-        "Virtualisation"
-      ],
       "cves": []
     },
     {
