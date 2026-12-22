@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:25:00.899Z",
+  "generatedAt": "2026-12-22T02:18:11.245Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,89 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121506",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+      "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+      "date": "2026-12-22T00:39:00.000Z",
+      "summary": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "IA",
+        "Microsoft 365"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121494",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+      "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
+      "date": "2026-12-21T23:32:52.000Z",
+      "summary": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ? a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Développeur",
+        "IA",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121497",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+      "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+      "date": "2026-12-21T22:34:02.000Z",
+      "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "IA",
+        "OpenAI"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121475",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+      "link": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+      "date": "2026-12-21T21:19:00.000Z",
+      "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Android",
+        "Hyper-V",
+        "Linux",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121174",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+      "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+      "date": "2026-12-21T20:28:07.000Z",
+      "summary": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "VPN",
+        "WireGuard"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121442",
       "feed": "itconnect",
@@ -355,86 +438,6 @@
         "Open Source",
         "Virtualbox",
         "Virtualisation"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121238",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-      "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
-      "date": "2026-12-16T16:24:13.000Z",
-      "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant a été publié sur IT-Connect .",
-      "categories": [
-        "Sécurité & Durcissement AD",
-        "Active Directory",
-        "Cybersécurité",
-        "Mots de passe"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121339",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
-      "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
-      "date": "2026-12-16T16:00:00.000Z",
-      "summary": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix. Le post Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK a été publié sur IT-Connect .",
-      "categories": [
-        "Bons Plans",
-        "Bon plan",
-        "Smart Home",
-        "WeLock"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121316",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-      "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
-      "date": "2026-12-16T15:17:26.000Z",
-      "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Cybersécurité",
-        "Microsoft",
-        "Windows 11"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121296",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-      "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-      "date": "2026-12-16T11:12:00.000Z",
-      "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "anssi",
-        "Chiffrement",
-        "Cybersécurité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120957",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
-      "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
-      "date": "2026-12-16T10:35:02.000Z",
-      "summary": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon. Le post Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max a été publié sur IT-Connect .",
-      "categories": [
-        "Bons Plans",
-        "Bon plan",
-        "mini PC",
-        "VZMORE"
       ],
       "cves": []
     },
