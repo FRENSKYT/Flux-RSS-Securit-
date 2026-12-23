@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:33:09.874Z",
+  "generatedAt": "2026-12-23T17:00:10.982Z",
   "feeds": [
     {
       "id": "alertes",
@@ -82,6 +82,37 @@
   },
   "items": [
     {
+      "id": "https://www.it-connect.fr/?p=118124",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
+      "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+      "date": "2026-12-23T17:00:00.000Z",
+      "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publié sur IT-Connect .",
+      "categories": [
+        "IA",
+        "Claude",
+        "ClaudeCode"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121597",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
+      "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
+      "date": "2026-12-23T10:25:00.000Z",
+      "summary": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés. Le post PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Microsoft",
+        "PowerToys",
+        "Windows"
+      ],
+      "cves": []
+    },
+    {
       "id": "https://www.it-connect.fr/?p=121493",
       "feed": "itconnect",
       "source": "IT-Connect",
@@ -161,6 +192,28 @@
         "Cyberattaque",
         "Cybersécurité"
       ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "categories": [],
       "cves": []
     },
     {
@@ -297,38 +350,6 @@
       "cves": [
         "CVE-2026-145459"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=118041",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
-      "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
-      "date": "2026-12-22T08:45:00.000Z",
-      "summary": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc. Le post Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande a été publié sur IT-Connect .",
-      "categories": [
-        "Commandes et Système",
-        "Linux",
-        "SMTP"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121157",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
-      "link": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
-      "date": "2026-12-22T08:45:00.000Z",
-      "summary": "Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point ! Le post Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ? a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Chiffrement",
-        "Cryptographie",
-        "Docker",
-        "Open Source"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
@@ -702,39 +723,6 @@
       ]
     },
     {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-      "categories": [],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -827,6 +815,17 @@
       "cves": [
         "CVE-2026-142748"
       ]
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+      "categories": [],
+      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
