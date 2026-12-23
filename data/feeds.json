@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:42:55.139Z",
+  "generatedAt": "2026-12-23T09:33:09.874Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,88 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121493",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
+      "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
+      "date": "2026-12-23T08:55:00.000Z",
+      "summary": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir. Le post Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Chiffrement",
+        "Cryptographie",
+        "HTTPS",
+        "Let's Encrypt"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121578",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
+      "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
+      "date": "2026-12-23T07:50:00.000Z",
+      "summary": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître. Le post immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ? a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Docker",
+        "NAS",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121574",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+      "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+      "date": "2026-12-23T06:00:00.000Z",
+      "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Hyper-V",
+        "Microsoft",
+        "UEFI",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121609",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+      "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+      "date": "2026-12-23T05:00:00.000Z",
+      "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Android",
+        "Cybersécurité",
+        "Google",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121623",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+      "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+      "date": "2026-12-23T04:25:00.000Z",
+      "summary": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121615",
       "feed": "itconnect",
@@ -249,58 +331,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=121492",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
-      "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
-      "date": "2026-12-22T07:13:00.000Z",
-      "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Linux",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-145930"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121381",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
-      "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
-      "date": "2026-12-22T06:00:00.000Z",
-      "summary": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Confidentialité",
-        "Cybersécurité",
-        "IA",
-        "OpenAI"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121506",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
-      "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
-      "date": "2026-12-22T00:39:00.000Z",
-      "summary": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "IA",
-        "Microsoft 365"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -342,38 +372,6 @@
       "date": "2026-12-22T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121494",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
-      "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
-      "date": "2026-12-21T23:32:52.000Z",
-      "summary": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ? a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Développeur",
-        "IA",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121497",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
-      "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-      "date": "2026-12-21T22:34:02.000Z",
-      "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IA",
-        "OpenAI"
-      ],
       "cves": []
     },
     {
