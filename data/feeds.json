@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:00:10.982Z",
+  "generatedAt": "2026-12-23T21:53:28.362Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,40 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121633",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+      "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+      "date": "2026-12-23T21:17:24.000Z",
+      "summary": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027 a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Copilot",
+        "Edge",
+        "Microsoft",
+        "Mots de passe"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121628",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+      "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+      "date": "2026-12-23T18:20:00.000Z",
+      "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Debian",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=118124",
       "feed": "itconnect",
@@ -317,39 +351,6 @@
         "Vulnérabilité"
       ],
       "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=56776",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-      "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
-      "date": "2026-12-22T15:52:17.000Z",
-      "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC. Le post Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
-      "categories": [
-        "Bons Plans",
-        "Bon plan"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121523",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
-      "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
-      "date": "2026-12-22T15:30:27.000Z",
-      "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459) a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Apple",
-        "Cybersécurité",
-        "iOS",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-145459"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
