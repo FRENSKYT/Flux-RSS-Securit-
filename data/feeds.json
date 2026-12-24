@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:08:02.183Z",
+  "generatedAt": "2026-12-24T16:43:42.503Z",
   "feeds": [
     {
       "id": "alertes",
@@ -94,6 +94,28 @@
         "Microsoft",
         "Windows 11"
       ],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "feed": "alertes",
+      "source": "CERT-FR",
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+      "categories": [],
+      "cves": []
+    },
+    {
+      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "feed": "securite",
+      "source": "CERT-FR",
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "categories": [],
       "cves": []
     },
     {
@@ -720,17 +742,6 @@
       "cves": [
         "CVE-2026-131530"
       ]
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-      "feed": "securite",
-      "source": "CERT-FR",
-      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-      "categories": [],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
@@ -1534,19 +1545,6 @@
       "summary": "Le secteur de la santé est un secteur hautement critique, qui intègre une typologie d’acteurs variée allant des acteurs liés à la gestion du système de santé, aux prestataires de soins, en passant par les industriels de produits de santé et les fournisseurs et prestataires pour le secteur de la...",
       "categories": [],
       "cves": []
-    },
-    {
-      "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
-      "feed": "alertes",
-      "source": "CERT-FR",
-      "title": "[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
-      "date": "2024-10-23T00:00:00.000Z",
-      "summary": "**[Mise à jour du 14 janvier 2025]** **Publication des correctifs** Le 14 janvier 2025, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2024-50566 qui correspond à la vulnérabilité de type jour-zéro pour laquelle une preuve de concept a été publiée en novembre 2024. Des...",
-      "categories": [],
-      "cves": [
-        "CVE-2024-50566"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-009/",
