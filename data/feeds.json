@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:53:28.362Z",
+  "generatedAt": "2026-12-24T09:08:02.183Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,21 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121592",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
+      "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
+      "date": "2026-12-24T06:00:00.000Z",
+      "summary": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K. Le post Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121633",
       "feed": "itconnect",
@@ -332,23 +347,6 @@
         "Copilot",
         "IA",
         "Microsoft"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121520",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-      "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-      "date": "2026-12-22T16:15:00.000Z",
-      "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Réseau",
-        "Routeur",
-        "Vulnérabilité"
       ],
       "cves": []
     },
