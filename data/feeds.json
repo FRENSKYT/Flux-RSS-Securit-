@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:54:24.054Z",
+  "generatedAt": "2026-12-26T23:22:49.306Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,56 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121704",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
+      "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
+      "date": "2026-12-26T22:00:00.000Z",
+      "summary": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire. Le post Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Cybersécurité",
+        "Kali Linux"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121691",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+      "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+      "date": "2026-12-26T20:50:00.000Z",
+      "summary": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ? a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Debian",
+        "Linux",
+        "Ubuntu"
+      ],
+      "cves": [
+        "CVE-2026-159651"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121686",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+      "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+      "date": "2026-12-26T20:08:49.000Z",
+      "summary": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ? a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "VPN"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121182",
       "feed": "itconnect",
@@ -321,56 +371,6 @@
       "cves": [
         "CVE-2026-157312"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121588",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
-      "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
-      "date": "2026-12-22T21:59:00.000Z",
-      "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Fuite de données"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121422",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
-      "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
-      "date": "2026-12-22T20:00:00.000Z",
-      "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse a été publié sur IT-Connect .",
-      "categories": [
-        "Tests",
-        "Hardware",
-        "mini PC",
-        "Review",
-        "Test"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121569",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
-      "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
-      "date": "2026-12-22T19:32:00.000Z",
-      "summary": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "Cybersécurité",
-        "WhatsApp"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
