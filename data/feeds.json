@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:43:42.503Z",
+  "generatedAt": "2026-12-26T08:54:24.054Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,22 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121182",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+      "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+      "date": "2026-12-26T07:00:00.000Z",
+      "summary": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "Patch Tuesday"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121592",
       "feed": "itconnect",
@@ -353,22 +369,6 @@
         "Cryptographie",
         "Cybersécurité",
         "WhatsApp"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=120767",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
-      "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
-      "date": "2026-12-22T19:00:00.000Z",
-      "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits a été publié sur IT-Connect .",
-      "categories": [
-        "Microsoft 365",
-        "Copilot",
-        "IA",
-        "Microsoft"
       ],
       "cves": []
     },
