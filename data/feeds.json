@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:22:49.306Z",
+  "generatedAt": "2026-12-27T16:46:49.150Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,59 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121700",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+      "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+      "date": "2026-12-27T16:00:00.000Z",
+      "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Apple",
+        "Cybersécurité",
+        "iOS",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121696",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+      "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+      "date": "2026-12-27T13:28:00.000Z",
+      "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-155101"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121692",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+      "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+      "date": "2026-12-27T12:00:00.000Z",
+      "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "SMB",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-126983"
+      ]
+    },
     {
       "id": "https://www.it-connect.fr/?p=121704",
       "feed": "itconnect",
@@ -300,38 +353,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=121609",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-      "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
-      "date": "2026-12-23T05:00:00.000Z",
-      "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Android",
-        "Cybersécurité",
-        "Google",
-        "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121623",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
-      "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
-      "date": "2026-12-23T04:25:00.000Z",
-      "summary": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -352,25 +373,6 @@
       "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "categories": [],
       "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121615",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-      "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-      "date": "2026-12-22T23:15:02.000Z",
-      "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312) a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Proxmox",
-        "Virtualisation",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-157312"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
