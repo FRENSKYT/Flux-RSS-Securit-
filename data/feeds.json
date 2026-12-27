@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:46:49.150Z",
+  "generatedAt": "2026-12-27T21:14:28.201Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,38 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121711",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+      "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+      "date": "2026-12-27T18:39:00.000Z",
+      "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Développeur",
+        "IA",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121755",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+      "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+      "date": "2026-12-27T17:16:50.000Z",
+      "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Apple",
+        "Linux",
+        "Mac"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121700",
       "feed": "itconnect",
@@ -316,39 +348,6 @@
         "Cryptographie",
         "HTTPS",
         "Let's Encrypt"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121578",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
-      "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
-      "date": "2026-12-23T07:50:00.000Z",
-      "summary": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître. Le post immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ? a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Docker",
-        "NAS",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121574",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-      "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
-      "date": "2026-12-23T06:00:00.000Z",
-      "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Hyper-V",
-        "Microsoft",
-        "UEFI",
-        "Windows 11"
       ],
       "cves": []
     },
