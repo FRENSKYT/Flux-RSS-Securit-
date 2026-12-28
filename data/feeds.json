@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:14:28.201Z",
+  "generatedAt": "2026-12-28T08:43:14.589Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,55 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121753",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+      "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
+      "date": "2026-12-28T08:00:00.000Z",
+      "summary": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles. Le post Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Open Source"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121776",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+      "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+      "date": "2026-12-28T06:15:00.000Z",
+      "summary": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir. Le post Home Assistant Installer : l’outil officiel pour créer votre serveur domotique a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "Open Source",
+        "Proxmox",
+        "Smart Home"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121764",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+      "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+      "date": "2026-12-28T05:00:00.000Z",
+      "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ? a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Nginx",
+        "Open Source",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-160086"
+      ]
+    },
     {
       "id": "https://www.it-connect.fr/?p=121711",
       "feed": "itconnect",
@@ -300,54 +349,6 @@
         "Debian",
         "Linux",
         "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=118124",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
-      "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
-      "date": "2026-12-23T17:00:00.000Z",
-      "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publié sur IT-Connect .",
-      "categories": [
-        "IA",
-        "Claude",
-        "ClaudeCode"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121597",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
-      "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
-      "date": "2026-12-23T10:25:00.000Z",
-      "summary": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés. Le post PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Microsoft",
-        "PowerToys",
-        "Windows"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121493",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
-      "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
-      "date": "2026-12-23T08:55:00.000Z",
-      "summary": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir. Le post Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits a été publié sur IT-Connect .",
-      "categories": [
-        "Web",
-        "Chiffrement",
-        "Cryptographie",
-        "HTTPS",
-        "Let's Encrypt"
       ],
       "cves": []
     },
