@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:44:58.974Z",
+  "generatedAt": "2026-12-29T10:25:01.209Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,21 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121290",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+      "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+      "date": "2026-12-29T08:00:00.000Z",
+      "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport a été publié sur IT-Connect .",
+      "categories": [
+        "Commandes et Système",
+        "Linux",
+        "Ubuntu"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121822",
       "feed": "itconnect",
@@ -344,25 +359,6 @@
       ],
       "cves": [
         "CVE-2026-155101"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121692",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
-      "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
-      "date": "2026-12-27T12:00:00.000Z",
-      "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Microsoft",
-        "SMB",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-126983"
       ]
     },
     {
