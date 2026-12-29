@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:44:23.380Z",
+  "generatedAt": "2026-12-29T02:44:58.974Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,58 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121822",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+      "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+      "date": "2026-12-28T22:54:00.000Z",
+      "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Claude",
+        "Confidentialité",
+        "Cybersécurité",
+        "IA"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121819",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+      "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+      "date": "2026-12-28T22:18:00.000Z",
+      "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591) a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-160591"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121816",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+      "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+      "date": "2026-12-28T21:35:52.000Z",
+      "summary": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "IA",
+        "Mistral AI"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=118787",
       "feed": "itconnect",
@@ -312,56 +364,6 @@
       "cves": [
         "CVE-2026-126983"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121704",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
-      "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
-      "date": "2026-12-26T22:00:00.000Z",
-      "summary": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire. Le post Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés ! a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Cybersécurité",
-        "Kali Linux"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121691",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
-      "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
-      "date": "2026-12-26T20:50:00.000Z",
-      "summary": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ? a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Debian",
-        "Linux",
-        "Ubuntu"
-      ],
-      "cves": [
-        "CVE-2026-159651"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121686",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
-      "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
-      "date": "2026-12-26T20:08:49.000Z",
-      "summary": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ? a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "VPN"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
