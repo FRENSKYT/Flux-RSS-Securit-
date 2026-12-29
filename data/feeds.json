@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:13:11.671Z",
+  "generatedAt": "2026-12-29T23:50:58.819Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,105 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121909",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+      "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+      "date": "2026-12-29T23:32:53.000Z",
+      "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Vulnérabilités"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121839",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+      "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+      "date": "2026-12-29T22:00:00.000Z",
+      "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-157642"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121864",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+      "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+      "date": "2026-12-29T20:48:00.000Z",
+      "summary": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020 a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "GLPI",
+        "Vulnérabilités"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121854",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+      "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+      "date": "2026-12-29T20:06:00.000Z",
+      "summary": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait. Le post Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Google",
+        "IA"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121843",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
+      "link": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
+      "date": "2026-12-29T19:35:00.000Z",
+      "summary": "WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir. Le post Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source a été publié sur IT-Connect .",
+      "categories": [
+        "Logiciel - OS",
+        "CPU",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121851",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
+      "link": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
+      "date": "2026-12-29T19:11:33.000Z",
+      "summary": "iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier. Le post Quel iPad Air reconditionné pour vos usages professionnels ? a été publié sur IT-Connect .",
+      "categories": [
+        "Mobile",
+        "Apple",
+        "iPad",
+        "Tablette"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121845",
       "feed": "itconnect",
@@ -230,72 +329,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=121788",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
-      "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
-      "date": "2026-12-28T10:00:00.000Z",
-      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Docker",
-        "PHP",
-        "Vulnérabilité"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121753",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
-      "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
-      "date": "2026-12-28T08:00:00.000Z",
-      "summary": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles. Le post Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121776",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
-      "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
-      "date": "2026-12-28T06:15:00.000Z",
-      "summary": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir. Le post Home Assistant Installer : l’outil officiel pour créer votre serveur domotique a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Open Source",
-        "Proxmox",
-        "Smart Home"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121764",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
-      "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
-      "date": "2026-12-28T05:00:00.000Z",
-      "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ? a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Nginx",
-        "Open Source",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-160086"
-      ]
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -326,38 +359,6 @@
       "date": "2026-12-28T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
       "categories": [],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121711",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
-      "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
-      "date": "2026-12-27T18:39:00.000Z",
-      "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Développeur",
-        "IA",
-        "Open Source"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121755",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
-      "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
-      "date": "2026-12-27T17:16:50.000Z",
-      "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "Apple",
-        "Linux",
-        "Mac"
-      ],
       "cves": []
     },
     {
