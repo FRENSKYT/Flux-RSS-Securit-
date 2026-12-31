@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:18:11.477Z",
+  "generatedAt": "2026-12-31T16:37:47.505Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,58 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121981",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+      "link": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+      "date": "2026-12-31T16:03:00.000Z",
+      "summary": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait. Le post Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Fuite de données"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121978",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+      "link": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+      "date": "2026-12-31T15:24:39.000Z",
+      "summary": "TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer. Le post TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "TP-Link",
+        "Vulnérabilités"
+      ],
+      "cves": [
+        "CVE-2026-126502"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121942",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+      "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+      "date": "2026-12-31T09:00:00.000Z",
+      "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357) a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Réseau",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-162357"
+      ]
+    },
     {
       "id": "https://www.it-connect.fr/?p=121960",
       "feed": "itconnect",
@@ -313,56 +365,6 @@
       "cves": []
     },
     {
-      "id": "https://www.it-connect.fr/?p=121909",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-      "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-      "date": "2026-12-29T23:32:53.000Z",
-      "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Vulnérabilités"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121839",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-      "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-      "date": "2026-12-29T22:00:00.000Z",
-      "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Linux",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-157642"
-      ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121864",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
-      "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
-      "date": "2026-12-29T20:48:00.000Z",
-      "summary": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020 a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "GLPI",
-        "Vulnérabilités"
-      ],
-      "cves": []
-    },
-    {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
       "feed": "securite",
       "source": "CERT-FR",
@@ -402,7 +404,7 @@
       "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "date": "2026-12-24T00:00:00.000Z",
-      "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées...",
+      "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées à cause d'incompatibilités dans des bibliothèques tierces...",
       "categories": [],
       "cves": []
     },
