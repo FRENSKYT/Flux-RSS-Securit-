@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:37:47.505Z",
+  "generatedAt": "2026-12-31T22:28:01.367Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,22 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121989",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+      "link": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+      "date": "2026-12-31T19:35:54.000Z",
+      "summary": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel. Le post GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité ! a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "GitHub",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121981",
       "feed": "itconnect",
@@ -311,25 +327,6 @@
         "Mots de passe"
       ],
       "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121912",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-      "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-      "date": "2026-12-30T05:00:00.000Z",
-      "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688) a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Proxmox",
-        "Virtualisation",
-        "Vulnérabilité"
-      ],
-      "cves": [
-        "CVE-2026-137688"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
