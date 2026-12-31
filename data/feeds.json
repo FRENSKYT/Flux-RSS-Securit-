@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:12:39.474Z",
+  "generatedAt": "2026-12-31T08:18:11.477Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,57 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=121960",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+      "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+      "date": "2026-12-31T06:00:00.000Z",
+      "summary": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir. Le post Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Asus",
+        "Cybersécurité",
+        "Vulnérabilité"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121967",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+      "link": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+      "date": "2026-12-31T05:00:00.000Z",
+      "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel. Le post ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "cves": [
+        "CVE-2026-157840"
+      ]
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=121970",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+      "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+      "date": "2026-12-31T02:24:41.000Z",
+      "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519 a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité",
+        "IA"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=121953",
       "feed": "itconnect",
@@ -308,55 +359,6 @@
         "Cybersécurité",
         "GLPI",
         "Vulnérabilités"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121854",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
-      "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
-      "date": "2026-12-29T20:06:00.000Z",
-      "summary": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait. Le post Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Google",
-        "IA"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121843",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
-      "link": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
-      "date": "2026-12-29T19:35:00.000Z",
-      "summary": "WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir. Le post Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source a été publié sur IT-Connect .",
-      "categories": [
-        "Logiciel - OS",
-        "CPU",
-        "Microsoft",
-        "Windows 11"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121851",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
-      "link": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
-      "date": "2026-12-29T19:11:33.000Z",
-      "summary": "iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier. Le post Quel iPad Air reconditionné pour vos usages professionnels ? a été publié sur IT-Connect .",
-      "categories": [
-        "Mobile",
-        "Apple",
-        "iPad",
-        "Tablette"
       ],
       "cves": []
     },
