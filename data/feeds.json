@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:52:48.771Z",
+  "generatedAt": "2027-01-02T07:29:13.001Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,39 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=122037",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
+      "link": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/",
+      "date": "2027-01-02T06:30:00.000Z",
+      "summary": "Ladybird, le navigateur open source doté de son propre moteur, arrive sur Windows en alpha. Extensions, limites, installation : voici l'essentiel à savoir. Le post Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Navigateur",
+        "Open Source",
+        "Windows"
+      ],
+      "cves": []
+    },
+    {
+      "id": "https://www.it-connect.fr/?p=122020",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+      "link": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+      "date": "2027-01-02T06:00:00.000Z",
+      "summary": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger. Le post Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité",
+        "Entra ID",
+        "Fuite de données"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=122022",
       "feed": "itconnect",
@@ -297,40 +330,6 @@
       "cves": [
         "CVE-2026-149566"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121932",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
-      "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
-      "date": "2026-12-30T21:39:00.000Z",
-      "summary": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Apple",
-        "Cybersécurité",
-        "iPhone",
-        "Malware"
-      ],
-      "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121943",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-      "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
-      "date": "2026-12-30T20:57:00.000Z",
-      "summary": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Apache",
-        "Cyberattaque",
-        "Cybersécurité",
-        "Vulnérabilité"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
