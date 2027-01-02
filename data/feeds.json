@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:45:35.515Z",
+  "generatedAt": "2027-01-02T19:51:32.820Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,21 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=122050",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "Michelin confirme un incident de cybersécurité et isole une partie de ses systèmes",
+      "link": "https://www.it-connect.fr/michelin-incident-cybersecurite/",
+      "date": "2027-01-02T18:03:00.000Z",
+      "summary": "Michelin a isolé une partie de ses systèmes après un incident de cybersécurité détecté fin décembre 2026. Données, usines, services : voici ce que l'on sait. Le post Michelin confirme un incident de cybersécurité et isole une partie de ses systèmes a été publié sur IT-Connect .",
+      "categories": [
+        "Actu Cybersécurité",
+        "Cyberattaque",
+        "Cybersécurité"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=122041",
       "feed": "itconnect",
@@ -311,23 +326,6 @@
       "cves": [
         "CVE-2026-157840"
       ]
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121970",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
-      "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
-      "date": "2026-12-31T02:24:41.000Z",
-      "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519 a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "Cybersécurité",
-        "IA"
-      ],
-      "cves": []
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
