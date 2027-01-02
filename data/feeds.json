@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:29:13.001Z",
+  "generatedAt": "2027-01-02T14:45:35.515Z",
   "feeds": [
     {
       "id": "alertes",
@@ -81,6 +81,22 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.it-connect.fr/?p=122041",
+      "feed": "itconnect",
+      "source": "IT-Connect",
+      "title": "PlayStation : Sony peut entraîner son IA avec vos données, et aucun réglage ne permet de refuser",
+      "link": "https://www.it-connect.fr/playstation-donnees-joueurs-entrainement-ia/",
+      "date": "2027-01-02T14:39:08.000Z",
+      "summary": "PlayStation : Sony s'autorise à entraîner son IA avec vos données personnelles, sans réglage pour refuser. Voici comment vous y opposer grâce au RGPD. Le post PlayStation : Sony peut entraîner son IA avec vos données, et aucun réglage ne permet de refuser a été publié sur IT-Connect .",
+      "categories": [
+        "Web",
+        "Confidentialité",
+        "Gaming",
+        "IA"
+      ],
+      "cves": []
+    },
     {
       "id": "https://www.it-connect.fr/?p=122037",
       "feed": "itconnect",
@@ -312,24 +328,6 @@
         "IA"
       ],
       "cves": []
-    },
-    {
-      "id": "https://www.it-connect.fr/?p=121953",
-      "feed": "itconnect",
-      "source": "IT-Connect",
-      "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
-      "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
-      "date": "2026-12-30T22:39:00.000Z",
-      "summary": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566) a été publié sur IT-Connect .",
-      "categories": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "VMware",
-        "Vulnérabilités"
-      ],
-      "cves": [
-        "CVE-2026-149566"
-      ]
     },
     {
       "id": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
